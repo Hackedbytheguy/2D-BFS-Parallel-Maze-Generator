@@ -1,0 +1,35 @@
+# Build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.dll
+*.dylib
+
+# Raylib build cache (if present)
+*.lib
+*.pdb
+
+# Generated binaries
+main
+build/
+bin/
+dist/
+
+# Makefile intermediate deps
+*.d
+
+# VS Code / editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
